@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT REGISTRATION FORM</title> <hr>
+</head>
+<body>
+ <h3 style="color: blue;"><center>STUDENT REGISTRATION FORM</center></h3>
+<form action="/submit" method="post">
+<table align="center" cellpadding="6">
+    <tr>
+        <td><label for="pname">Parent Name:</label></td>
+<td><input type="text" id="pname" name="pname" placeholder="Enter Your Name" required> </td>
+</tr>
+<tr>
+<td><label for="mail">Email:</label></td>
+<td><input type="email" id="mail" name="mail" required></td>
+</tr>
+<tr>
+<td><label for="pass">Password</label> </td>
+<td><input type="password" id="pass" name="pass"></td>
+ </tr>
+ <tr>
+ <td><input type="Submit" value="Register"></td>
+ <td><input type="Reset" value="Clear"> </td> 
+ <hr>
+</tr>
+
+</table>
+</form>  <hr>   
+<br>
+<h4 style="color: blueviolet;"> <Center>FILL UP STUDENT DETAILS</Center></h4>
+<form action="/submit" method="post">
+<table align="center" cellpadding="6">
+    <tr>
+        <td> <label for="wname">Student Name:</label></td>
+        <td> <input type="text" id="wname" name="wname"></td>
+    </tr>
+    <tr>
+        <td> <label for="dod">Date Of Birth</label></td>
+        <td> <input type="text" id="dod" name="dod"></td>
+    </tr>
+    <tr>
+        <td> <label for="phone">Parent Call Number</label></td>
+        <td> <input type="tel" name="phone" id="phone" maxlength="10"></td>
+    </tr>
+    <tr>
+        <td> <label for="gender">Gender:</label></td>
+        <td> 
+        <input type="radio" id="male" name="gender" value="Male" >Male
+        <input type="radio" id="female" name="gender" value="Female">female
+        </td> 
+    </tr>
+<tr>
+    <td> <label for="syllabus">Syllabus:</label></td>
+    <td> <select name="syllabus" id="syllabus">
+        <option value="">---select---</option>
+        <option value="cbse">CBSE</option>
+        <option value="icse">ICSE</option>
+        <option value="igcse">IGCSE</option>
+        <option value="ib">IB</option>
+        <option value="keralastate"><Selected> Kerala State</option>
+    </select></td>
+</tr>
+<tr>
+    <td> <label for="class">Class:</label></td>
+    <td> <input type="radio" id="8" name="class" value="8">8
+    <input type="radio" id="9" name="class" value="9">9
+    <input type="radio" id="10" name="class" value="10">10
+    </td>
+</tr>
+<tr>
+    <td> <label for="subjects">SUBJECTS:</label></td>
+    <td>
+        <select name="subjects" id="subjects">
+            <option value="">---select---</option>
+            <option value="science">SCIENCE</option>
+            <option value="maths">MATHEMATICS</option>
+            <OPtion value="socialstudies"> <selected>HISTORY</OPtion>
+        </select>
+    </td>
+</tr>
+<tr>
+    <td><label for="address">Address:</label></td>
+    <td> <textarea name="address" id="address" rows="8" cols="15" placeholder="Write Your Address Here"></textarea></td>
+</tr>
+<tr>
+    <td> <input type="submit" value="SUBMIT"></td>
+    <td> <input type="reset" value="RESET"></td>
+</tr>
+</table>
+<hr>
+</form>
+</body>
+</html>
